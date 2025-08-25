@@ -6,8 +6,12 @@ from typing import Dict
 
 app = FastAPI(
     title="Multilingual Summarization API",
-    description="API for multilingual text summarization"
+    description="API for multilingual text summarization",
+    docs_url="/docs",
+    redoc_url="/redoc",
+    openapi_url="/openapi.json"
 )
+
 
 # Lazy loading models - don't load all at startup
 model_names = {
